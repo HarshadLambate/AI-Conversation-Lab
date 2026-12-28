@@ -2,14 +2,12 @@
 **/obj/
 .vs/
 .env
-conversations/**
-!conversations/.gitkeep
+# Ignore root-level runtime data without matching the source Conversations folder.
+/conversations/**
+!/conversations/.gitkeep
 # Local development secrets
 appsettings.dev.json
 
 # Build output
 bin/
 obj/
-
-# Local conversation data
-conversations/
