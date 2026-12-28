@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Dev" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="AIConversationLab.Web.csproj">
+    <BuildType Solution="Dev|*" Project="Development" />
+  </Project>
+</Solution>

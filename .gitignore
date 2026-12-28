@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+.env
+conversations/**
+!conversations/.gitkeep
+# Local development secrets
+appsettings.dev.json
+
+# Build output
+bin/
+obj/
+
+# Local conversation data
+conversations/
